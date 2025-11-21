@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=Shantell+Sans&family=Sen&family=Red+Hat+Text:wght@400;600&display=swap');
+
+/* --- RESET --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --- GLOBAL LAYOUT --- */
+.app {
+  background-color: #F6FDCF;
+  min-height: 100vh;
+  padding: 0px 60px;
+  font-family: 'Red Hat Text', sans-serif;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* --- HEADER --- */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  margin-bottom: 30px;
+  width: 100%;
+}
+
+.logo-main {
+  width: 150px;
+  height: auto;
+  margin-bottom: -50px;
+  z-index: 2;
+}
+
+.header-text {
+  text-align: center;
+  margin-top: 5px;
+  margin-bottom: -10px;
+}
+
+.header-text h1 {
+  font-family: 'Shantell Sans', cursive;
+  color: #2e7d32;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.header-text p {
+  font-family: 'Red Hat Text', sans-serif;
+  color: #333;
+  font-size: 15px;
+  letter-spacing: 1px;
+  margin-top: -5px;
+}
+
+.header-icons-container {
+  position: absolute;
+  right: 40px;   /* Shifts them to the left (away from edge) */
+  top: 115px;    /* Keeps them down near the blue card */
+  display: flex;
+  align-items: flex-end;
+  gap: 15px;
+}
+
+.icon-roulette {
+  width: 70px;
+  height: auto;
+}
+
+.icon-notepad {
+  width: 50px;
+  height: auto;
+  margin-bottom: 0px;
+}
+
+/* --- CARDS COMMON STYLES --- */
+.card {
+  background-color: #6BC4F5;
+  border: 2px solid #000;
+  border-radius: 40px;
+  padding: 20px 20px;
+  margin-bottom: 20px;
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  position: relative;
+  min-height: 120px;
+  overflow: visible;
+}
+
+.card h2 {
+  font-family: 'Sen', sans-serif;
+  font-size: 38px;
+  font-weight: 400;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* --- CARD ASSETS --- */
+.asset-lotus {
+  position: absolute;
+  width: 170px;
+  left: -30px;
+  top: 45%;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+.asset-ice {
+  position: absolute;
+  width: 220px;
+  left: -60px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+.sherlock-wrapper {
+  position: absolute;
+  left: -60px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 150px;
+  height: 150px;
+  z-index: 10;
+}
+
+.asset-hat {
+  position: absolute;
+  width: 215px;
+  top: -47px;
+  left: 30px;
+  z-index: 1;
+}
+
+.asset-glass {
+  position: absolute;
+  width: 110px;
+  bottom: 0;
+  left: 28px;
+  z-index: 2;
+}
+
+/* --- INNER CARD LAYOUT (THE FIX) --- */
+.card-content {
+  margin-left: 100px;
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 20px;
+}
+
+.card-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.timer-screen {
+  background-color: #000;
+  color: #fff;
+  border-radius: 20px;
+  width: 355px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Red Hat Text', sans-serif;
+  font-size: 48px;
+  font-weight: 600;
+}
+
+
+/* Buttons */
+.btn-green {
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 0;              /* Remove padding */
+  font-family: 'Red Hat Text', sans-serif;
+  font-size: 32px;         /* Larger font */
+  cursor: pointer;
+  font-weight: 600;
+  width: 140px;            /* Fixed width */
+  height: 45px;            /* Fixed height */
+}
+
+.btn-grey {
+  background-color: #9E9E9E;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 0;              /* Remove padding */
+  font-family: 'Red Hat Text', sans-serif;
+  font-size: 32px;         /* Larger font */
+  cursor: pointer;
+  font-weight: 600;
+  width: 140px;            /* Fixed width */
+  height: 45px;            /* Fixed height */
+}
+
+/* --- STATS CARD --- */
+.stats-card-layout {
+  margin-bottom: 5px;      
+}
+
+.stats-card-layout .stats-content {
+  margin-left: 100px;
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 20px;
+}
+
+.stats-row {
+  display: flex;
+  gap: 15px;
+  margin-left: auto;
+}
+
+.stat-box {
+  background-color: #000;
+  border-radius: 20px;
+  padding: 15px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 180px;
+  min-height: 100px;
+}
+
+.stat-label {
+  color: #aaa;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.stat-value {
+  color: #fff;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+/* --- FOOTER --- */
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 0px;
+  gap: -30px;
+}
+
+.footer-img {
+  width: 155px;
+  height: auto;
+}
+
+.footer-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-text p {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.btn-wake {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 28px;
+  font-size: 16px;
+  margin-top: 8px;
+  cursor: pointer;
+}
